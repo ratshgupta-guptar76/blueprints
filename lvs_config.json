@@ -6,7 +6,8 @@
 	"TOP_SOURCE": "A07_dcim_top",
 	"TOP_LAYOUT": "$TOP_SOURCE",
 	"EXTRACT_FLATGLOB": [
-		""
+		"9T_tileable",
+		"tap_col"
 	],
 	"EXTRACT_ABSTRACT": [
 		""
