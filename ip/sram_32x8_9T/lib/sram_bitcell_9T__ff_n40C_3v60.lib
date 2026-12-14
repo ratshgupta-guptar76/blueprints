@@ -53,12 +53,36 @@ library (sram_bitcell_9T) {
       capacitance : 0.000201; /* real, from 9T_tb.spice extraction */
       related_power_pin  : VDD;
       related_ground_pin : VSS;
+      timing () {
+        related_pin : "WL";
+        timing_type : hold_falling;
+        rise_constraint (scalar) { values("0.25"); }
+        fall_constraint (scalar) { values("0.25"); }
+      }
+      timing () {
+        related_pin : "WL";
+        timing_type : setup_falling;
+        rise_constraint (scalar) { values("1.5"); }
+        fall_constraint (scalar) { values("1.5"); }
+      }
     }
     pin (WBLB) {
       direction   : input;
       capacitance : 0.000110; /* real, from 9T_tb.spice extraction */
       related_power_pin  : VDD;
       related_ground_pin : VSS;
+      timing () {
+        related_pin : "WL";
+        timing_type : hold_falling;
+        rise_constraint (scalar) { values("0.25"); }
+        fall_constraint (scalar) { values("0.25"); }
+      }
+      timing () {
+        related_pin : "WL";
+        timing_type : setup_falling;
+        rise_constraint (scalar) { values("1.5"); }
+        fall_constraint (scalar) { values("1.5"); }
+      }
     }
     pin (RBL) {
       direction   : output;

@@ -348,6 +348,7 @@ def a07_dcim_top_runner():
             src_path / "shift_accum.sv",
             src_path / "dcim_array.sv",
             src_path / "control_fsm.sv",
+            src_path / "sram_write_port.sv",
             src_path / "dcim_top.sv",
             src_path / "A07_dcim_top.sv",
             proj_path / "../ip/sram_32x8_9T/vh/sram_32x8_9T.v",

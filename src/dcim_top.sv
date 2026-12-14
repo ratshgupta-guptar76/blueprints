@@ -37,6 +37,11 @@ logic [$clog2(DW)-1:0]   bp_idx;
 logic [ROWS-1:0]         act_bp;
 logic [COLS-1:0]         w_buf;
 
+// Registered SRAM write port (sram_write_port.sv -> dcim_array)
+logic                    wr_en;
+logic [$clog2(ROWS)-1:0] wr_addr;
+logic [COLS-1:0]         wr_data;
+
 // AND-Mult Matrix
 logic [ROWS-1:0][COLS-1:0]           pp;
 
@@ -102,15 +107,32 @@ control_fsm #(
     .y_en      (y_en)
 );
 
+// sram_write_port.sv: holds write data/address stable around the word-line pulse
+sram_write_port #(
+    .ROWS(ROWS),
+    .COLS(COLS)
+) SRAM_WRITE_PORT (
+    .clk     (clk),
+    .rst_n   (rst_n),
+// Input Signals
+    .w_en    (w_en),
+    .row_addr(row_addr),
+    .w_buf   (w_buf),
+// Output Signals
+    .wr_en   (wr_en),
+    .wr_addr (wr_addr),
+    .wr_data (wr_data)
+);
+
 // dcim_array
 dcim_array #(
     .ROWS(ROWS),
     .COLS(COLS)
 ) DCIM_ARRAY (
 // Input Signals
-    .w_en(w_en),
-    .row_addr(row_addr),
-    .w_buf(w_buf),
+    .w_en(wr_en),
+    .row_addr(wr_addr),
+    .w_buf(wr_data),
     .act_bp(act_bp),
 // Output Signals
     .pp(pp)

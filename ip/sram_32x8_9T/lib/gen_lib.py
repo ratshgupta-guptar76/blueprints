@@ -104,6 +104,11 @@ def bus_type(name, width):
             f'  }}\n')
 
 
+# Write-port timing checks (WBL/WBLB vs falling WL); values and their
+# measurement are documented in write_checks.py.
+from write_checks import write_wl_checks  # noqa: E402
+
+
 def write_corner_lib(corner, params, pin_cap_pf, area_um2):
     out = HERE / f"{CELL}__{corner}.lib"
     temperature = params["temperature"]
@@ -165,7 +170,14 @@ def write_corner_lib(corner, params, pin_cap_pf, area_um2):
             f.write('      related_power_pin  : VDD;\n')
             f.write('      related_ground_pin : VSS;\n')
             for k in range(width):
-                f.write(f'      pin ({name}[{k}]) {{ capacitance : {bit_caps[k]:.6f}; }}\n')
+                if name in ('WBL', 'WBLB'):
+                    # column k's bitline is shared by every row: check it against all 32 WLs
+                    f.write(f'      pin ({name}[{k}]) {{\n')
+                    f.write(f'        capacitance : {bit_caps[k]:.6f};\n')
+                    write_wl_checks(f, '        ', ' '.join(f'WL[{r}]' for r in range(32)))
+                    f.write('      }\n')
+                else:
+                    f.write(f'      pin ({name}[{k}]) {{ capacitance : {bit_caps[k]:.6f}; }}\n')
             f.write('    }\n')
 
         rbl_caps = [pin_cap_pf[f'RBL[{k}]'] for k in range(256)]

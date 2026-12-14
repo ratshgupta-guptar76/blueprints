@@ -145,14 +145,126 @@ library (sram_32x8_9T) {
       capacitance : 0.026674; /* mean of 8 extracted per-bit values */
       related_power_pin  : VDD;
       related_ground_pin : VSS;
-      pin (WBL[0]) { capacitance : 0.027516; }
-      pin (WBL[1]) { capacitance : 0.027515; }
-      pin (WBL[2]) { capacitance : 0.027515; }
-      pin (WBL[3]) { capacitance : 0.027515; }
-      pin (WBL[4]) { capacitance : 0.027515; }
-      pin (WBL[5]) { capacitance : 0.027515; }
-      pin (WBL[6]) { capacitance : 0.027515; }
-      pin (WBL[7]) { capacitance : 0.020790; }
+      pin (WBL[0]) {
+        capacitance : 0.027516;
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : hold_falling;
+          rise_constraint (scalar) { values("0.25"); }
+          fall_constraint (scalar) { values("0.25"); }
+        }
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : setup_falling;
+          rise_constraint (scalar) { values("1.5"); }
+          fall_constraint (scalar) { values("1.5"); }
+        }
+      }
+      pin (WBL[1]) {
+        capacitance : 0.027515;
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : hold_falling;
+          rise_constraint (scalar) { values("0.25"); }
+          fall_constraint (scalar) { values("0.25"); }
+        }
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : setup_falling;
+          rise_constraint (scalar) { values("1.5"); }
+          fall_constraint (scalar) { values("1.5"); }
+        }
+      }
+      pin (WBL[2]) {
+        capacitance : 0.027515;
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : hold_falling;
+          rise_constraint (scalar) { values("0.25"); }
+          fall_constraint (scalar) { values("0.25"); }
+        }
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : setup_falling;
+          rise_constraint (scalar) { values("1.5"); }
+          fall_constraint (scalar) { values("1.5"); }
+        }
+      }
+      pin (WBL[3]) {
+        capacitance : 0.027515;
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : hold_falling;
+          rise_constraint (scalar) { values("0.25"); }
+          fall_constraint (scalar) { values("0.25"); }
+        }
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : setup_falling;
+          rise_constraint (scalar) { values("1.5"); }
+          fall_constraint (scalar) { values("1.5"); }
+        }
+      }
+      pin (WBL[4]) {
+        capacitance : 0.027515;
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : hold_falling;
+          rise_constraint (scalar) { values("0.25"); }
+          fall_constraint (scalar) { values("0.25"); }
+        }
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : setup_falling;
+          rise_constraint (scalar) { values("1.5"); }
+          fall_constraint (scalar) { values("1.5"); }
+        }
+      }
+      pin (WBL[5]) {
+        capacitance : 0.027515;
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : hold_falling;
+          rise_constraint (scalar) { values("0.25"); }
+          fall_constraint (scalar) { values("0.25"); }
+        }
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : setup_falling;
+          rise_constraint (scalar) { values("1.5"); }
+          fall_constraint (scalar) { values("1.5"); }
+        }
+      }
+      pin (WBL[6]) {
+        capacitance : 0.027515;
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : hold_falling;
+          rise_constraint (scalar) { values("0.25"); }
+          fall_constraint (scalar) { values("0.25"); }
+        }
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : setup_falling;
+          rise_constraint (scalar) { values("1.5"); }
+          fall_constraint (scalar) { values("1.5"); }
+        }
+      }
+      pin (WBL[7]) {
+        capacitance : 0.020790;
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : hold_falling;
+          rise_constraint (scalar) { values("0.25"); }
+          fall_constraint (scalar) { values("0.25"); }
+        }
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : setup_falling;
+          rise_constraint (scalar) { values("1.5"); }
+          fall_constraint (scalar) { values("1.5"); }
+        }
+      }
     }
     bus (WBLB) {
       bus_type    : BUS8;
@@ -160,14 +272,126 @@ library (sram_32x8_9T) {
       capacitance : 0.008618; /* mean of 8 extracted per-bit values */
       related_power_pin  : VDD;
       related_ground_pin : VSS;
-      pin (WBLB[0]) { capacitance : 0.010566; }
-      pin (WBLB[1]) { capacitance : 0.008339; }
-      pin (WBLB[2]) { capacitance : 0.008339; }
-      pin (WBLB[3]) { capacitance : 0.008339; }
-      pin (WBLB[4]) { capacitance : 0.008339; }
-      pin (WBLB[5]) { capacitance : 0.008339; }
-      pin (WBLB[6]) { capacitance : 0.008340; }
-      pin (WBLB[7]) { capacitance : 0.008342; }
+      pin (WBLB[0]) {
+        capacitance : 0.010566;
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : hold_falling;
+          rise_constraint (scalar) { values("0.25"); }
+          fall_constraint (scalar) { values("0.25"); }
+        }
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : setup_falling;
+          rise_constraint (scalar) { values("1.5"); }
+          fall_constraint (scalar) { values("1.5"); }
+        }
+      }
+      pin (WBLB[1]) {
+        capacitance : 0.008339;
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : hold_falling;
+          rise_constraint (scalar) { values("0.25"); }
+          fall_constraint (scalar) { values("0.25"); }
+        }
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : setup_falling;
+          rise_constraint (scalar) { values("1.5"); }
+          fall_constraint (scalar) { values("1.5"); }
+        }
+      }
+      pin (WBLB[2]) {
+        capacitance : 0.008339;
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : hold_falling;
+          rise_constraint (scalar) { values("0.25"); }
+          fall_constraint (scalar) { values("0.25"); }
+        }
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : setup_falling;
+          rise_constraint (scalar) { values("1.5"); }
+          fall_constraint (scalar) { values("1.5"); }
+        }
+      }
+      pin (WBLB[3]) {
+        capacitance : 0.008339;
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : hold_falling;
+          rise_constraint (scalar) { values("0.25"); }
+          fall_constraint (scalar) { values("0.25"); }
+        }
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : setup_falling;
+          rise_constraint (scalar) { values("1.5"); }
+          fall_constraint (scalar) { values("1.5"); }
+        }
+      }
+      pin (WBLB[4]) {
+        capacitance : 0.008339;
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : hold_falling;
+          rise_constraint (scalar) { values("0.25"); }
+          fall_constraint (scalar) { values("0.25"); }
+        }
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : setup_falling;
+          rise_constraint (scalar) { values("1.5"); }
+          fall_constraint (scalar) { values("1.5"); }
+        }
+      }
+      pin (WBLB[5]) {
+        capacitance : 0.008339;
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : hold_falling;
+          rise_constraint (scalar) { values("0.25"); }
+          fall_constraint (scalar) { values("0.25"); }
+        }
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : setup_falling;
+          rise_constraint (scalar) { values("1.5"); }
+          fall_constraint (scalar) { values("1.5"); }
+        }
+      }
+      pin (WBLB[6]) {
+        capacitance : 0.008340;
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : hold_falling;
+          rise_constraint (scalar) { values("0.25"); }
+          fall_constraint (scalar) { values("0.25"); }
+        }
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : setup_falling;
+          rise_constraint (scalar) { values("1.5"); }
+          fall_constraint (scalar) { values("1.5"); }
+        }
+      }
+      pin (WBLB[7]) {
+        capacitance : 0.008342;
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : hold_falling;
+          rise_constraint (scalar) { values("0.25"); }
+          fall_constraint (scalar) { values("0.25"); }
+        }
+        timing () {
+          related_pin : "WL[0] WL[1] WL[2] WL[3] WL[4] WL[5] WL[6] WL[7] WL[8] WL[9] WL[10] WL[11] WL[12] WL[13] WL[14] WL[15] WL[16] WL[17] WL[18] WL[19] WL[20] WL[21] WL[22] WL[23] WL[24] WL[25] WL[26] WL[27] WL[28] WL[29] WL[30] WL[31]";
+          timing_type : setup_falling;
+          rise_constraint (scalar) { values("1.5"); }
+          fall_constraint (scalar) { values("1.5"); }
+        }
+      }
     }
 
     bus (RBL) {

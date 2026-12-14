@@ -38,6 +38,7 @@ VERILOG_FILES:
 - dir::../src/weight_load.sv
 - dir::../src/stream_out.sv
 - dir::../src/control_fsm.sv
+- dir::../src/sram_write_port.sv
 - dir::../src/dcim_top.sv
 - dir::../src/chip_core.sv
 - dir::../src/chip_top.sv

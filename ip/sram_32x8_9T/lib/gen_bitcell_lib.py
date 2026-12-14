@@ -79,6 +79,11 @@ def load_bitcell_pin_caps_pf():
     return {pin: totals_ff[pin] / 1000.0 for pin in ("A", "WL", "WBL", "WBLB", "RBL")}
 
 
+# Write-port timing checks (WBL/WBLB vs falling WL); values and their
+# measurement are documented in write_checks.py.
+from write_checks import write_wl_checks  # noqa: E402
+
+
 def write_corner_lib(corner, params, pin_cap_pf):
     out = HERE / f"{CELL}__{corner}.lib"
     temperature = params["temperature"]
@@ -130,6 +135,8 @@ def write_corner_lib(corner, params, pin_cap_pf):
             f.write(f'      capacitance : {pin_cap_pf[pin]:.6f}; /* real, from 9T_tb.spice extraction */\n')
             f.write('      related_power_pin  : VDD;\n')
             f.write('      related_ground_pin : VSS;\n')
+            if pin in ("WBL", "WBLB"):
+                write_wl_checks(f, '      ', 'WL')
             f.write('    }\n')
 
         f.write('    pin (RBL) {\n')
